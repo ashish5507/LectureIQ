@@ -4,6 +4,51 @@ LectureIQ is a powerful, multi-modal lecture intelligence platform built for stu
 
 With LectureIQ, students get highly organized notes, practice questions, pop quizzes, and gap analysis that compares their own notes against the professor's emphasized points.
 
+## 📸 Application Showcase
+
+<div align="center">
+  <img src="assets/login.png" width="800" alt="Secure Authentication">
+  <p><em><strong>Secure Login:</strong> Authentication flow powered by Supabase.</em></p>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="assets/dashboard.png" width="800" alt="LectureIQ Dashboard">
+  <p><em><strong>The Dashboard:</strong> Manage your lecture library, upload new files, or paste YouTube links to begin processing.</em></p>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="assets/workflow.png" width="800" alt="Processing Workflow">
+  <p><em><strong>Intelligence Pipeline:</strong> Real-time progress tracking as the backend extracts audio, transcribes via Whisper, and generates RAG content.</em></p>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="assets/notes.png" width="800" alt="Generated Study Notes">
+  <p><em><strong>Structured Notes:</strong> Detailed, formatted markdown study notes generated directly from the lecture transcript.</em></p>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="assets/quiz.png" width="800" alt="Interactive Quiz">
+  <p><em><strong>Interactive Quizzes:</strong> Dynamically generated multi-step pop quizzes to test your comprehension.</em></p>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="assets/asklecture.png" width="800" alt="Ask Lecture Chat">
+  <p><em><strong>Lecture Chat:</strong> A dedicated RAG assistant where you can ask specific questions and get answers grounded entirely in the lecture material.</em></p>
+</div>
+
+<br />
+
+
 ## Features
 - **Upload Flexibility:** Support for YouTube URLs, video files (`.mp4`, `.mov`, `.mkv`), and audio files (`.mp3`, `.wav`, `.m4a`).
 - **Intelligence Pipeline:** Automated transcription (Whisper), emphasis detection, and markdown note generation via RAG (Groq + Llama 3).

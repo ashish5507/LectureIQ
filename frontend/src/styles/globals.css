@@ -1,0 +1,252 @@
+@import "tailwindcss";
+
+/* ═══════════════════════════════════════════
+   LectureIQ — Premium Editorial Design System
+   ═══════════════════════════════════════════ */
+
+@theme {
+  --color-forest: #1C3F2B;
+  --color-forest-dark: #11261A;
+  --color-forest-light: #E8F0EB;
+  --color-sky: #0284C7;
+  --color-sky-light: #E0F2FE;
+  --color-coral: #EA580C;
+  --color-coral-light: #FFEDD5;
+  --color-lavender: #7C3AED;
+
+  --color-cream: #FDFCF8;
+  --color-sand: #F4F3ED;
+  --color-ink: #181816;
+  --color-slate: #5C5C55;
+  --color-muted: #9E9E95;
+  --color-line: #E8E6DF;
+  --color-red: #B91C1C;
+  --color-amber: #D97706;
+  --color-pure: #FFFFFF;
+}
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  /* The beautifully restored grid for the landing page */
+  body {
+    background-color: var(--color-cream);
+    background-image:
+      linear-gradient(to right, rgba(232, 230, 223, 0.7) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(232, 230, 223, 0.7) 1px, transparent 1px);
+    background-size: 64px 64px;
+    color: var(--color-ink);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-line);
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-muted);
+  }
+
+  ::selection {
+    background-color: var(--color-forest-light);
+    color: var(--color-forest-dark);
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-forest);
+    outline-offset: 2px;
+  }
+}
+
+/* ══ NEW: Premium Background Patterns ══ */
+.bg-pattern-dots {
+  background-image: radial-gradient(var(--color-line) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+.bg-pattern-plus {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%231C3F2B' fill-opacity='0.04'%3E%3Cpath d='M30 28h-4v-4h-2v4h-4v2h4v4h2v-4h4v-2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Premium SaaS Shadows & Glass */
+.shadow-premium {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03), 0 0 0 1px rgba(0, 0, 0, 0.02);
+}
+
+.shadow-premium-hover:hover {
+  box-shadow: 0 12px 20px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04), 0 0 0 1px rgba(0, 0, 0, 0.02);
+  transform: translateY(-2px);
+}
+
+.glass-panel {
+  background: rgba(253, 252, 248, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Skeleton loader */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--color-sand) 25%, var(--color-line) 50%, var(--color-sand) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: 4px;
+}
+
+/* Timestamp badges */
+.timestamp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  background: var(--color-forest-light);
+  color: var(--color-forest);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  cursor: pointer;
+  transition: all 200ms ease;
+  border: 1px solid transparent;
+}
+
+.timestamp-badge:hover {
+  border-color: var(--color-forest);
+  background: white;
+}
+
+/* Markdown Typography */
+.markdown-content h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-top: 3.5rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-line);
+  color: var(--color-ink);
+  letter-spacing: -0.01em;
+}
+
+.markdown-content h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-ink);
+}
+
+.markdown-content p {
+  margin-bottom: 1.5rem;
+  line-height: 1.85;
+  color: var(--color-slate);
+  font-size: 1rem;
+}
+
+.markdown-content ul {
+  margin-bottom: 1.5rem;
+  padding-left: 1.5rem;
+  list-style-type: disc;
+}
+
+.markdown-content li {
+  margin-bottom: 0.75rem;
+  line-height: 1.7;
+  color: var(--color-slate);
+  padding-left: 0.25rem;
+}
+
+.markdown-content strong {
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.markdown-content code {
+  background: var(--color-sand);
+  color: var(--color-forest);
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.85em;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+}
+
+.markdown-content pre {
+  background: var(--color-ink);
+  color: var(--color-sand);
+  padding: 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin-bottom: 16px;
+  border: 1px solid var(--color-line);
+}
+
+.markdown-content pre code {
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+.markdown-content blockquote {
+  border-left: 3px solid var(--color-forest);
+  padding-left: 16px;
+  margin: 16px 0;
+  color: var(--color-slate);
+  font-style: italic;
+  background: var(--color-forest-light);
+  padding: 12px 16px;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Multi-color Ambient Orbs */
+@keyframes float-slow {
+
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+}
+
+.ambient-orb-forest {
+  animation: float-slow 20s ease-in-out infinite;
+}
+
+.ambient-orb-sky {
+  animation: float-slow 25s ease-in-out infinite reverse;
+}
+
+.ambient-orb-coral {
+  animation: float-slow 22s ease-in-out infinite 5s;
+}
